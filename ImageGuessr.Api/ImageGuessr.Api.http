@@ -1,6 +1,34 @@
-@ImageGuessr.Api_HostAddress = http://localhost:5292
+@ImageGuessrApi_HostAddress = http://localhost:5292
 
-GET {{ImageGuessr.Api_HostAddress}}/weatherforecast/
+GET {{ImageGuessrApi_HostAddress}}/weatherforecast/
 Accept: application/json
+
+###
+
+GET {{ImageGuessrApi_HostAddress}}/users
+Accept: application/json
+
+###
+
+GET {{ImageGuessrApi_HostAddress}}/users/1
+Accept: application/json
+
+###
+
+POST {{ImageGuessrApi_HostAddress}}/users
+Content-Type: application/json
+
+{ "username": "alice", "email": "alice@example.com" }
+
+###
+
+PUT {{ImageGuessrApi_HostAddress}}/users/1
+Content-Type: application/json
+
+{ "username": "alice2", "email": "alice2@example.com" }
+
+###
+
+DELETE {{ImageGuessrApi_HostAddress}}/users/1
 
 ###
